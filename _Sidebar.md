@@ -1,3 +1,3 @@
 Project Roadmap & Technical Documents
 
-Project Meetings
+[Project Meetings](https://github.com/KOREN-Platform/Open-Collaboration/wiki/Project-Meetings)
