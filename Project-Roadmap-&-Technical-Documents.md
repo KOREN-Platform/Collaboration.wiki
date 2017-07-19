@@ -8,7 +8,7 @@
 
 KOREN 2015 기술문서 #1 
 
-[오픈 SmartX 플랫폼에 통합된 SmartX Box의 원격 자동설치 및 제어](hhttps://github.com/KOREN-Platform/Open-Collaboration/blob/master/Project_Roadmap_and_Technical_Documents/2015%20%231-KOREN%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C_%231_%EC%98%A4%ED%94%88%20SmartX%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%97%90_%ED%86%B5%ED%95%A9%EB%90%9CSmartXBox%EC%9D%98_%EC%9B%90%EA%B2%A9%EC%9E%90%EB%8F%99%EC%84%A4%EC%B9%98%EB%B0%8F%EC%A0%9C%EC%96%B4_v1R1.pdf)
+[오픈 SmartX 플랫폼에 통합된 SmartX Box의 원격 자동설치 및 제어](https://github.com/KOREN-Platform/Open-Collaboration/blob/master/Project_Roadmap_and_Technical_Documents/2015%20%231-KOREN%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C_%231_%EC%98%A4%ED%94%88%20SmartX%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%97%90_%ED%86%B5%ED%95%A9%EB%90%9CSmartXBox%EC%9D%98_%EC%9B%90%EA%B2%A9%EC%9E%90%EB%8F%99%EC%84%A4%EC%B9%98%EB%B0%8F%EC%A0%9C%EC%96%B4_v1R1.pdf)
 
 KOREN 2015 기술문서 #2 
 
