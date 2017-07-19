@@ -1,5 +1,3 @@
-# Project Roadmap & Technical Documents
-
 ## KOREN 2017 Project Roadmap
 
 ![](https://github.com/KOREN-Platform/Playground/blob/master/Images/main.png)
