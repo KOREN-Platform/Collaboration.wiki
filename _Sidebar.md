@@ -1,5 +1,13 @@
-[Home](https://github.com/KOREN-Platform/Open-Collaboration/wiki)
+[KOREN 2017 Project Overview](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Project-Overview)
 
-[Project Roadmap & Technical Documents](https://github.com/KOREN-Platform/Open-Collaboration/wiki/Project-Roadmap-&-Technical-Documents)
+[KOREN 2017 Participants](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Participants)
+
+[KOREN 2017 TASKS](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Tasks)
+
+[KOREN 2017 Demonstrations](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Project-Demonstrations)
+
+---
+
+[KOREN-Platform Technical Documents](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-Platform-Technical-Documents)
 
 [Project Schedule & Meetings](https://github.com/KOREN-Platform/Collaboration/wiki/Project-Schedule-&-Meetings)
