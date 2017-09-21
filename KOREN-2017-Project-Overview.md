@@ -1,5 +1,4 @@
 ## KOREN 2017 Project Overview
-------------------------------
 
 ### 산업인터넷 확산을 위한 KOREN 오픈플랫폼의 단계별 실증
 
@@ -8,3 +7,31 @@
 ![](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Vision/Images/main.png)
 
 이를 위하여 “KOREN SDI 고도화와 연계된 오픈 플랫폼의 단계별 통합 계획 수립 및 오픈포탈 구축”, “IoT-Cloud 대응 SmartX Playground 와 연동하는 하부 오픈 플랫폼 1단계 구축”, “Orchestration OpenAPIs 중심의 상부 오픈 플랫폼의 1단계 구축”, “SmartX 오픈 플랫폼을 활용한 선택한 산업인터넷 도메인에 대한 응용서비스 실증”으로 나눠진 4개의 Task들을 수행하여 KOREN 오픈플랫폼 구축 및 Github 오픈소스 공개, 응용서비스 실증 구현 및 공개 데모, KOREN 오픈플랫폼 기반 실증 결과 보고서 등을 산출하고자 함. 
+
+## KOREN 2017 Links
+
+[KOREN 2017 Project Overview](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Project-Overview)
+
+[KOREN 2017 Participants](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Participants)
+
+[KOREN 2017 TASKS](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Tasks)
+
+[KOREN 2017 Demonstrations](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Project-Demonstrations)
+
+[KOREN-Platform Technical Documents](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-Platform-Technical-Documents)
+
+[Project Schedule & Meetings](https://github.com/KOREN-Platform/Collaboration/wiki/Project-Schedule-&-Meetings)
+  
+----------
+  
+## KOREN 2017 Github Architecture
+![](https://github.com/KOREN-Platform/Collaboration/blob/master/Images/Github%20Architecture.PNG)
+
+## KOREN 2017 Repository Links
+[KOREN-Platform Playground](https://github.com/KOREN-Platform/Playground)
+  
+[KOREN-Platform Platform](https://github.com/KOREN-Platform)
+
+[KOREN-Platform Services](https://github.com/KOREN-Platform/Services)
+  
+[KOREN-Platform Collaboration](https://github.com/KOREN-Platform/Collaboration)
