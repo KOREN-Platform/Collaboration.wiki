@@ -4,6 +4,8 @@
 
 [KOREN 2017 TASKS](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Tasks)
 
+[KOREN 2017 Software Solutions](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Software-Solutions)
+
 [KOREN 2017 Demonstrations](https://github.com/KOREN-Platform/Collaboration/wiki/KOREN-2017-Project-Demonstrations)
 
 ---
